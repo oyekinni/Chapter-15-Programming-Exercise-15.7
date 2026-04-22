@@ -9,7 +9,8 @@ public class Exercise15_07 extends Application {
 
     @Override
     public void start(Stage primaryStage) {
-        Circle circle = new Circle(60);
+        // circle changes color when mouse is pressed and released
+        Circle circle = new Circle(50);
         circle.setStroke(Color.BLACK);
         circle.setFill(Color.WHITE);
 
@@ -24,7 +25,7 @@ public class Exercise15_07 extends Application {
             circle.setFill(Color.WHITE);
         });
 
-        Scene scene = new Scene(pane, 200, 200);
+        Scene scene = new Scene(pane, 250, 250);
         primaryStage.setTitle("Exercise15_07");
         primaryStage.setScene(scene);
         primaryStage.show();
